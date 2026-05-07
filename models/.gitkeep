@@ -1,0 +1,7 @@
+# models/
+# Place your trained model files here (.pkl, .h5, .pt, .bin)
+# These are excluded from git via .gitignore
+
+# Example files you might add:
+# - skill_classifier.pkl  (scikit-learn model)
+# - resume_embeddings.npy (pre-computed embeddings)

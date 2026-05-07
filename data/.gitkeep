@@ -1,0 +1,8 @@
+# data/
+# Place your dataset files here
+# These are excluded from git via .gitignore
+
+# Example files:
+# - job_descriptions.csv
+# - skills_database.json
+# - resume_samples/
