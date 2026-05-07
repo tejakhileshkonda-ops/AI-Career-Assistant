@@ -199,9 +199,9 @@ Distributed under the MIT License. See `LICENSE` for details.
 
 ## 🙋 Author
 
-**Your Name**
-- LinkedIn: [linkedin.com/in/yourname](https://linkedin.com/in/yourname)
-- GitHub: [@yourusername](https://github.com/yourusername)
+**konda tej akhilesh**
+- LinkedIn: [linkedin.com/in/tejakhilesh-konda-](https://www.linkedin.com/in/tejakhilesh-konda-)
+- GitHub: [@tejakhileshkonda-ops](https://github.com/tejakhileshkonda-ops)
 - Email: your.email@example.com
 
 ---
